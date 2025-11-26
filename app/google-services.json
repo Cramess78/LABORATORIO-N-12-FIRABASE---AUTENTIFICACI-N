@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "660881995966",
+    "project_id": "cursos-f1fe5",
+    "storage_bucket": "cursos-f1fe5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660881995966:android:cd007e289adc3927df86ef",
+        "android_client_info": {
+          "package_name": "com.ccencho.cursos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxVpU_Mu2MPjb7UF4YlPs4E2l82eljtKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
